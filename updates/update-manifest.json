@@ -9,9 +9,9 @@
                  },
     "games":  {
                   "kotor1":  {
-                                 "build":  202612241447,
+                                 "build":  202612251041,
                                  "packageUrl":  "Project-Crossroads-Update-kotor1.zip",
-                                 "sha256":  "45BE8AE34DA36F200367A7CDBB688928242E62BBE8549EE8AE61A53FAD7585A5"
+                                 "sha256":  "77227C51E69492F7F3F6175EE71DB02D422FA84FECB345A2DA57B89919807D69"
                              },
                   "fallout3":  {
                                    "build":  202609031754,
