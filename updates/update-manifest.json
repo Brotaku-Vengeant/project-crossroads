@@ -1,17 +1,17 @@
 {
-    "build":  202611152149,
+    "build":  202612270342,
     "packageUrl":  "Project-Crossroads-Update.zip",
-    "sha256":  "FC4B5A3D1A6461F7859DC9E5C6AA3B056E6C37C8BAB52344A18AF0DD083CE850",
+    "sha256":  "75225E09FD86B216EA54A59664739C7C02535A8C92F0D97D6BAC14D985E70B35",
     "platform":  {
-                     "build":  202611152149,
+                     "build":  202612270342,
                      "packageUrl":  "Project-Crossroads-Update-platform.zip",
-                     "sha256":  "65E230CD21E68CDE8308905DE92DAF216534677DC48E818918276A011454492D"
+                     "sha256":  "966DC1BD343A28C78B020DD986240912991426C57B05DEFC7ABF8D3230545812"
                  },
     "games":  {
                   "kotor1":  {
-                                 "build":  202612251041,
+                                 "build":  202612270342,
                                  "packageUrl":  "Project-Crossroads-Update-kotor1.zip",
-                                 "sha256":  "77227C51E69492F7F3F6175EE71DB02D422FA84FECB345A2DA57B89919807D69"
+                                 "sha256":  "66CAFA8E3EBDB2D7CF36CE895DDF4C2F6060EB89A5D7409AD020D4D267CA1C35"
                              },
                   "fallout3":  {
                                    "build":  202609031754,
